@@ -1,4 +1,4 @@
-# Open Targets OTAR3098: Preclinical Tissue Proteomics
+# Open Targets OTAR3098: Preclinical Species Proteomics
 
 OTAR3098 curates and reanalyses public proteomics datasets from non-human primates (NHP), rats, dogs, and minipigs for the Safety 2.0 project. The aim is to characterise tissue protein expression in preclinical species and support comparison with human expression resources.
 
